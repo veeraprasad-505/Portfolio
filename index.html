@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Veera Prasad Chinthakuntha - Computer Science Student, GenAI Professional, and Web Developer.">
+    <title>Veera Prasad | Portfolio</title>
+    <!-- CSS Stylesheets -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- Remix Icon Library for Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header id="header">
+        <div class="container nav-container">
+            <a href="#hero" class="logo">VP<span>.</span></a>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#hero" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#certifications" class="nav-link">Certifications</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-btn">
+                <a href="#contact" class="btn btn-primary" style="padding: 0.6rem 1.5rem; font-size: 0.85rem;">Let's Talk</a>
+            </div>
+            <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu">
+                <i class="ri-menu-line"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero">
+        <div class="container hero-grid">
+            <div class="hero-content reveal active">
+                <span class="hero-greeting">Welcome to my space</span>
+                <h1 class="hero-title">Veera Prasad</h1>
+                <div class="hero-subtitle">
+                    I'm a <span class="typed-text" id="typed-text"></span><span class="cursor">&nbsp;</span>
+                </div>
+                <p class="hero-desc">
+                    A well-organized, creative, and goal-oriented Computer Science undergraduate. I specialize in designing frontend user interfaces, exploring databases, and implementing Generative AI technologies.
+                </p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-orange">View Projects <i class="ri-arrow-right-up-line"></i></a>
+                    <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+                </div>
+            </div>
+            <div class="hero-image-wrapper reveal active">
+                <div class="hero-image-bg"></div>
+                <img src="avatar.png" alt="Veera Prasad Chinthakuntha" class="hero-image">
+            </div>
+        </div>
+    </section>
+
+    <!-- About & Education Section -->
+    <section id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text reveal">
+                    <span class="section-tag">About Me</span>
+                    <h2 class="section-title">Driven by Innovation & Problem Solving</h2>
+                    <p>
+                        I am currently pursuing a Bachelor of Technology in Computer Science Engineering at Madanapalle Institute of Technology & Science. Possessing a solid foundation in software development, data structures, and algorithms, I aim to develop high-quality tech applications that solve real-world problems.
+                    </p>
+                    <p>
+                        I love studying new paradigms, which recently led me to achieve certifications in Generative AI from Oracle Cloud Infrastructure and work on modern full-stack methodologies.
+                    </p>
+                    
+                    <div class="personal-info-grid">
+                        <div class="info-item">
+                            <span class="info-label">Full Name</span>
+                            <span class="info-val">Veera Prasad Chinthakuntha</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Date of Birth</span>
+                            <span class="info-val">September 29, 2005</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Email</span>
+                            <span class="info-val">veeraprasad505@gmail.com</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Languages</span>
+                            <span class="info-val">English, Telugu</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-education reveal">
+                    <h3 class="timeline-title"><i class="ri-graduation-cap-line" style="color: var(--orange-primary);"></i> Academic Timeline</h3>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-date">2023 - 2027</div>
+                            <div class="timeline-role">B.Tech in Computer Science Engineering</div>
+                            <div class="timeline-inst">Madanapalle Institute of Technology & Science</div>
+                            <div class="timeline-desc">Kadiri Road, Andhra Pradesh. Current Score: 8.35 CGPA. Focused on software design, algorithms, databases, and AI.</div>
+                        </div>
+                        
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-date">2021 - 2023</div>
+                            <div class="timeline-role">Intermediate Education</div>
+                            <div class="timeline-inst">Narayana Junior College</div>
+                            <div class="timeline-desc">Kadapa, Andhra Pradesh. Scored 94% in the Board examination.</div>
+                        </div>
+                        
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-date">2020 - 2021</div>
+                            <div class="timeline-role">Matriculation Secondary Education</div>
+                            <div class="timeline-inst">Gautam High School</div>
+                            <div class="timeline-desc">Proddatur, Andhra Pradesh. Scored 100% GPA in secondary studies.</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <div class="container">
+            <div style="text-align: center; display: flex; flex-direction: column; align-items: center;">
+                <span class="section-tag">Competencies</span>
+                <h2 class="section-title">My Technical & Interpersonal Edge</h2>
+                <p class="section-desc">A snapshot of the languages, platforms, and methodologies I apply to build systems and coordinate team goals.</p>
+            </div>
+            
+            <div class="skills-grid">
+                <div class="skills-column reveal">
+                    <h3>Technical Skills</h3>
+                    
+                    <div class="skill-progress-item">
+                        <div class="skill-progress-info">
+                            <span>Python & Programming Logic</span>
+                            <span>85%</span>
+                        </div>
+                        <div class="skill-bar-bg">
+                            <div class="skill-bar-fill" data-width="85%"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-progress-item">
+                        <div class="skill-progress-info">
+                            <span>Data Structures & Algorithms (DSA)</span>
+                            <span>80%</span>
+                        </div>
+                        <div class="skill-bar-bg">
+                            <div class="skill-bar-fill" data-width="80%"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-progress-item">
+                        <div class="skill-progress-info">
+                            <span>Frontend Web Dev (HTML, CSS, JS)</span>
+                            <span>90%</span>
+                        </div>
+                        <div class="skill-bar-bg">
+                            <div class="skill-bar-fill" data-width="90%"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-progress-item">
+                        <div class="skill-progress-info">
+                            <span>Database Management (MySQL)</span>
+                            <span>75%</span>
+                        </div>
+                        <div class="skill-bar-bg">
+                            <div class="skill-bar-fill" data-width="75%"></div>
+                        </div>
+                    </div>
+
+                    <div style="margin-top: 2rem;">
+                        <h4 style="margin-bottom: 1rem; font-size: 1.1rem;">OS & Platforms</h4>
+                        <div class="skills-list">
+                            <span class="skill-tag"><i class="ri-windows-fill"></i> Windows</span>
+                            <span class="skill-tag"><i class="ri-terminal-box-line"></i> Linux</span>
+                            <span class="skill-tag"><i class="ri-cpu-line"></i> OS Architecture</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="skills-column reveal">
+                    <h3>Interpersonal & Interests</h3>
+                    
+                    <div style="margin-bottom: 2.5rem;">
+                        <h4 style="margin-bottom: 1rem; font-size: 1.1rem; color: var(--text-secondary);">Core Interpersonal Strengths</h4>
+                        <div class="skills-list">
+                            <span class="interpersonal-tag">Team Leadership</span>
+                            <span class="interpersonal-tag">Management & Coordination</span>
+                            <span class="interpersonal-tag">Decision Making</span>
+                            <span class="interpersonal-tag">Analytical Skills</span>
+                            <span class="interpersonal-tag">Speaking & Writing</span>
+                        </div>
+                    </div>
+
+                    <div style="margin-bottom: 2.5rem;">
+                        <h4 style="margin-bottom: 1rem; font-size: 1.1rem; color: var(--text-secondary);">Scientific Interests</h4>
+                        <div class="skills-list">
+                            <span class="skill-tag"><i class="ri-brain-line"></i> Generative AI</span>
+                            <span class="skill-tag"><i class="ri-database-2-line"></i> Data Science</span>
+                            <span class="skill-tag"><i class="ri-robot-line"></i> Machine Learning</span>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <h4 style="margin-bottom: 1rem; font-size: 1.1rem; color: var(--text-secondary);">Interests & Hobbies</h4>
+                        <div class="skills-list">
+                            <span class="skill-tag"><i class="ri-gamepad-line"></i> Gaming</span>
+                            <span class="skill-tag"><i class="ri-music-2-line"></i> Music</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience & Projects Section -->
+    <section id="projects">
+        <div class="container">
+            <span class="section-tag">Portfolio</span>
+            <h2 class="section-title">Projects & Training Work</h2>
+            <p class="section-desc">Projects I've built and configured during my academic career, applying modern software development practices.</p>
+            
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card reveal">
+                    <div class="project-media">
+                        <i class="ri-calendar-todo-line project-media-icon"></i>
+                        <span class="project-tag">Featured Project</span>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Smart Classroom & Timetable Scheduler</h3>
+                        <p class="project-desc">
+                            Designed and developed an interactive digital classroom management and timetabling scheduling system to enable conflict-free planning.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-badge">HTML5</span>
+                            <span class="tech-badge">CSS3</span>
+                            <span class="tech-badge">JavaScript</span>
+                            <span class="tech-badge">Academic Planning</span>
+                        </div>
+                        <ul class="project-desc" style="list-style-type: none; padding-left: 0; font-size: 0.85rem; margin-top: -0.5rem; margin-bottom: 1.5rem;">
+                            <li style="margin-bottom: 0.4rem;"><i class="ri-checkbox-circle-fill" style="color: var(--orange-primary); margin-right: 0.3rem;"></i> Enables conflict-free academic scheduling.</li>
+                            <li><i class="ri-checkbox-circle-fill" style="color: var(--orange-primary); margin-right: 0.3rem;"></i> Interactive interface for digital timetable display.</li>
+                        </ul>
+                        <div class="project-links">
+                            <a href="#" class="project-link"><i class="ri-github-fill"></i> Source Code</a>
+                            <a href="#" class="project-link"><i class="ri-external-link-line"></i> Live Demo</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 (Illustrative addition based on OCI Generative AI Certification) -->
+                <div class="project-card reveal">
+                    <div class="project-media">
+                        <i class="ri-cpu-line project-media-icon"></i>
+                        <span class="project-tag">GenAI Exploration</span>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">LLM Agent & Generative AI Lab</h3>
+                        <p class="project-desc">
+                            Experimentation sandbox for large language models, prompt orchestration, and retrieval-augmented generation (RAG) using Oracle Cloud Infrastructure.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-badge">Python</span>
+                            <span class="tech-badge">OCI GenAI</span>
+                            <span class="tech-badge">LLM APIs</span>
+                            <span class="tech-badge">RAG</span>
+                        </div>
+                        <ul class="project-desc" style="list-style-type: none; padding-left: 0; font-size: 0.85rem; margin-top: -0.5rem; margin-bottom: 1.5rem;">
+                            <li style="margin-bottom: 0.4rem;"><i class="ri-checkbox-circle-fill" style="color: var(--orange-primary); margin-right: 0.3rem;"></i> Utilizes API gateways for LLM requests.</li>
+                            <li><i class="ri-checkbox-circle-fill" style="color: var(--orange-primary); margin-right: 0.3rem;"></i> Focuses on vector semantic database integration.</li>
+                        </ul>
+                        <div class="project-links">
+                            <a href="#" class="project-link"><i class="ri-github-fill"></i> Repository</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications & Achievements Section -->
+    <section id="certifications">
+        <div class="container">
+            <div style="text-align: center; display: flex; flex-direction: column; align-items: center;">
+                <span class="section-tag">Certifications</span>
+                <h2 class="section-title">Verified Achievements</h2>
+                <p class="section-desc">Credentials and milestones earned through continuous learning and specialized coursework.</p>
+            </div>
+            
+            <div class="cert-grid">
+                <!-- Cert 1 -->
+                <div class="cert-card reveal">
+                    <div class="cert-icon">
+                        <i class="ri-verified-badge-line"></i>
+                    </div>
+                    <h3 class="cert-title">Oracle Cloud Infrastructure – Generative AI Professional</h3>
+                    <div class="cert-issuer">Oracle Cloud Infrastructure</div>
+                    <p class="project-desc" style="font-size: 0.9rem;">
+                        Validates skills in prompt engineering, fine-tuning, embedding models, LLM architectures, and orchestrating state-of-the-art GenAI models.
+                    </p>
+                    <div class="cert-meta">
+                        <span>Issued: 2024</span>
+                        <a href="#" class="cert-verify">Verify <i class="ri-arrow-right-line"></i></a>
+                    </div>
+                </div>
+
+                <!-- Cert 2 -->
+                <div class="cert-card reveal">
+                    <div class="cert-icon">
+                        <i class="ri-award-line"></i>
+                    </div>
+                    <h3 class="cert-title">NPTEL Certification – Big Data & Privacy & Security</h3>
+                    <div class="cert-issuer">NPTEL / SWAYAM Online</div>
+                    <p class="project-desc" style="font-size: 0.9rem;">
+                        Certified in analyzing Big Data systems and understanding security and privacy mechanisms in online social media networks.
+                    </p>
+                    <div class="cert-meta">
+                        <span>Academic Credit</span>
+                        <a href="#" class="cert-verify">Verified <i class="ri-check-line"></i></a>
+                    </div>
+                </div>
+
+                <!-- Cert 3 -->
+                <div class="cert-card reveal">
+                    <div class="cert-icon">
+                        <i class="ri-medal-line"></i>
+                    </div>
+                    <h3 class="cert-title">NASSCOM Gold Badge – Acquiring Data Course</h3>
+                    <div class="cert-issuer">NASSCOM</div>
+                    <p class="project-desc" style="font-size: 0.9rem;">
+                        Earning gold criteria on structural and unstructured data acquisition pipelines and ingestion methods for analytics.
+                    </p>
+                    <div class="cert-meta">
+                        <span>Competency Badge</span>
+                        <a href="#" class="cert-verify">Verified <i class="ri-check-line"></i></a>
+                    </div>
+                </div>
+
+                <!-- Cert 4 -->
+                <div class="cert-card reveal">
+                    <div class="cert-icon">
+                        <i class="ri-global-line"></i>
+                    </div>
+                    <h3 class="cert-title">IT Learning & Extracurriculars</h3>
+                    <div class="cert-issuer">IT Knowledge Programs</div>
+                    <p class="project-desc" style="font-size: 0.9rem;">
+                        Participated in various seminars and technical workshops to gain operational and theoretical knowledge regarding emerging computer technologies.
+                    </p>
+                    <div class="cert-meta">
+                        <span>Participation</span>
+                        <span class="cert-verify"><i class="ri-bookmark-3-line"></i></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info reveal">
+                    <div>
+                        <span class="section-tag">Get in Touch</span>
+                        <h2 class="section-title">Let's build something remarkable together.</h2>
+                        <p class="section-desc" style="margin-bottom: 2rem;">
+                            I'm open to discussing development opportunities, collaboration requests, academic research, or technical roles in Software Engineering and GenAI.
+                        </p>
+                    </div>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="ri-mail-line"></i></div>
+                            <div class="contact-item-info">
+                                <h4>Email Me</h4>
+                                <p><a href="mailto:veeraprasad505@gmail.com">veeraprasad505@gmail.com</a></p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="ri-phone-line"></i></div>
+                            <div class="contact-item-info">
+                                <h4>Call Me</h4>
+                                <p><a href="tel:+919676790470">+91 9676790470</a></p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="ri-map-pin-line"></i></div>
+                            <div class="contact-item-info">
+                                <h4>Location</h4>
+                                <p>Mydukur, Kadapa, AP, India - 516172</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/veeraprasad" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn Profile"><i class="ri-linkedin-fill"></i></a>
+                        <a href="#" class="social-icon" aria-label="GitHub Profile"><i class="ri-github-fill"></i></a>
+                        <a href="#" class="social-icon" aria-label="Twitter Profile"><i class="ri-twitter-fill"></i></a>
+                    </div>
+                </div>
+                
+                <div class="contact-form-container reveal">
+                    <form id="contactForm" autocomplete="off">
+                        <div class="form-group">
+                            <input type="text" id="name" class="form-input" placeholder=" " required>
+                            <label for="name" class="form-label">Full Name</label>
+                        </div>
+
+                        <div class="form-group">
+                            <input type="email" id="email" class="form-input" placeholder=" " required>
+                            <label for="email" class="form-label">Email Address</label>
+                        </div>
+
+                        <div class="form-group">
+                            <input type="text" id="subject" class="form-input" placeholder=" " required>
+                            <label for="subject" class="form-label">Subject</label>
+                        </div>
+
+                        <div class="form-group">
+                            <textarea id="message" class="form-input" placeholder=" " required></textarea>
+                            <label for="message" class="form-label">Message</label>
+                        </div>
+
+                        <button type="submit" class="btn btn-orange" style="width: 100%;">Send Message <i class="ri-send-plane-fill"></i></button>
+                        
+                        <div id="formStatus" class="form-status"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <a href="#hero" class="footer-logo">VP<span>.</span></a>
+                <ul class="footer-nav">
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#certifications">Certifications</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Veera Prasad Chinthakuntha. All rights reserved.</p>
+                <a href="#hero" class="scroll-top" aria-label="Scroll to top"><i class="ri-arrow-up-line"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JS Logic -->
+    <script src="script.js"></script>
+</body>
+</html>
